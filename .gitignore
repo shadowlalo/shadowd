@@ -1,0 +1,11 @@
+/plots/
+/node_key.json
+/node_id.txt
+*.sh
+*.log
+shadowy*
+/data/
+/blockchain/
+.idea
+*.json
+blockchain.*
